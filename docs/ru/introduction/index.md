@@ -13,7 +13,7 @@ description: Что охватывает документация разрабо
 
 - **Справочник API** — справочник JSON-RPC для [condenser_api](/api/condenser_api/) и пространств имён API AppBase (account history, follow, market history, witness и другие), где каждый метод задокументирован на своей странице. Автоматически генерируемый [индекс API](/api/) перечисляет все API и их методы.
 - **Руководства** — документация, ориентированная на задачи: [Введение](/introduction/) (эта страница), руководство [Быстрый старт](/quickstart/) со списком поддерживаемых сообществом [публичных узлов](/quickstart/), [глоссарий](/glossary/) терминов Steem, а также каталог [Ресурсы](/resources/) (раздел [Тестовая сеть](/testnet/) всё ещё в подготовке).
-- **Сервисы** — документация сервисов вокруг цепочки: сервис изображений [ImageHoster](/services/imagehoster.html), [Jussi](/services/jussi.html) (документация готовится) и [Steem DAO](/services/steem-dao.html).
+- **Сервисы** — документация сервисов вокруг цепочки: сервис изображений [ImageHoster](/services/imagehoster.html), [Jussi](/services/jussi.html) и [Steem DAO](/services/steem-dao.html).
 
 ## Языки
 
